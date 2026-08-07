@@ -1,28 +1,10 @@
-# 👨‍💻 GH7 | Full Stack Developer
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF88&height=180&section=header&text=GH7&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=60&descSize=20" width="100%"/>
-
-### Desenvolvedor Full Stack • IA • Web • Automação
-
-<p>
-Transformando ideias em experiências digitais através de código.
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,50:00A3FF,100:00D4FF&height=200&section=header&text=GH7&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER&descAlignY=58&descSize=18"/>
 </p>
 
-<a href="https://www.linkedin.com/in/guilhermegh7dev/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<h1 align="center">👨‍💻 GH7 | Full Stack Developer</h1>
 
-<a href="mailto:designerdeartegh@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/guilhermelopesGh7">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+<h3 align="center">Desenvolvedor Full Stack • IA • Web • Automação</h3>
 
 ---
 
@@ -60,35 +42,26 @@ Meu objetivo é evoluir continuamente, desenvolver projetos reais e conquistar m
 
 ### 🎨 Front-end
 
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
-
-</div>
+![HTML5](https://img.shields.io/badge/HTML5-0066FF?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-007ACC?style=for-the-badge\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0088FF?style=for-the-badge\&logo=javascript\&logoColor=white)
+![React](https://img.shields.io/badge/React-00A8FF?style=for-the-badge\&logo=react\&logoColor=white)
 
 ### ⚙️ Back-end
 
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=nodejs,python,cs"/>
-
-</div>
+![Node.js](https://img.shields.io/badge/Node.js-0066FF?style=for-the-badge\&logo=node.js\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-007ACC?style=for-the-badge\&logo=python\&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-0088FF?style=for-the-badge\&logo=csharp\&logoColor=white)
 
 ### 🗄️ Banco de Dados
 
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=mysql,postgresql"/>
-
-</div>
+![SQL](https://img.shields.io/badge/SQL-0066FF?style=for-the-badge\&logo=mysql\&logoColor=white)
 
 ### 🛠️ Ferramentas
 
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio"/>
-
-</div>
+![Git](https://img.shields.io/badge/Git-007ACC?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-0066FF?style=for-the-badge\&logo=github\&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0088FF?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
 
 ---
 
@@ -137,33 +110,25 @@ Aqui você encontrará projetos desenvolvidos para colocar meus conhecimentos em
 
 # 📊 GitHub Stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=guilhermelopesGh7&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=00FF88&icon_color=00FF88&text_color=ffffff"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermelopesGh7&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&title_color=00FF88&text_color=ffffff"/>
-
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=guilhermelopesGh7&show_icons=true&theme=transparent&title_color=0088FF&icon_color=00A8FF&text_color=ffffff&border_color=0066FF"/>
+</p>
 
 ---
 
 # 🔥 Sequência de contribuições
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=guilhermelopesGh7&theme=github-dark-blue&hide_border=true&background=00000000&ring=00FF88&fire=00FF88&currStreakLabel=00FF88"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=guilhermelopesGh7&theme=transparent&border=0066FF&stroke=0066FF&ring=0088FF&fire=00A8FF&currStreakLabel=00A8FF&sideLabels=ffffff&dates=888888"/>
+</p>
 
 ---
 
-# 📈 Atividade
+# 📈 Linguagens
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=guilhermelopesGh7&bg_color=000000&color=ffffff&line=00ff88&point=ffffff&area=true&hide_border=true"/>
-
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermelopesGh7&layout=compact&theme=transparent&title_color=0088FF&text_color=ffffff&border_color=0066FF"/>
+</p>
 
 ---
 
@@ -183,7 +148,7 @@ Aqui você encontrará projetos desenvolvidos para colocar meus conhecimentos em
 
 # 🧠 Atualmente estudando
 
-```yaml
+```text
 Front-end:
   - JavaScript
   - React
@@ -217,14 +182,8 @@ Estou aberto a conhecer outros desenvolvedores, participar de projetos e encontr
 
 ---
 
-<div align="center">
+<h3 align="center">「 CODE • CREATE • EVOLVE 」</h3>
 
-### 「 CODE • CREATE • EVOLVE 」
-
-<img src="https://komarev.com/ghpvc/?username=guilhermelopesGh7&color=00ff88&style=for-the-badge&label=PROFILE+VIEWS"/>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,100:000000&height=120&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,50:00A3FF,100:00D4FF&height=100&section=footer"/>
+</p>
